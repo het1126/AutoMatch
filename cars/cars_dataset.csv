@@ -1,0 +1,316 @@
+car_id,brand,model,year,price_inr,fuel_type,transmission,body_type,seating_capacity,mileage_kmpl,engine_cc,safety_rating,use_case
+1,Lexus,LX,2022,266.5,Diesel,Automatic,SUV,7,6.8,3346,5,Luxury
+2,Maruti Suzuki,Fronx,2023,9.1,Petrol,Automatic,SUV,5,24.0,1197,4,Daily Commute
+3,Mercedes-Benz,AMG GT 63,2024,254.8,Petrol,Automatic,Sedan,4,7.8,3982,5,Sports
+4,Audi,Q3,2023,45.0,Petrol,Automatic,SUV,5,14.1,1984,5,Luxury
+5,Mahindra,Thar ROXX,2025,16.8,Petrol,Manual,SUV,5,14.1,1997,4,Off-road
+6,Land Rover,Discovery Sport,2023,74.6,Diesel,Automatic,SUV,7,11.3,1997,4,Luxury
+7,Lexus,ES,2025,60.4,Diesel,Automatic,Sedan,5,21.1,2487,4,Luxury
+8,Tata,Nexon,2024,12.5,Petrol,Automatic,SUV,5,17.6,1199,3,Family
+9,Tata,Safari,2023,18.3,Petrol,Manual,SUV,7,13.8,1956,4,Family
+10,BMW,Z4,2025,79.8,Petrol,Automatic,Coupe,2,14.3,1998,5,Sports
+11,Tata,Nexon,2024,10.3,Petrol,Manual,SUV,5,18.6,1199,4,Family
+12,Mahindra,XUV300,2023,9.0,Petrol,Automatic,SUV,5,16.1,1497,3,Daily Commute
+13,Hyundai,Ioniq 5,2022,45.9,Electric,Automatic,SUV,5,631,0,4,Luxury
+14,Maruti Suzuki,Vitara Brezza,2022,10.3,Diesel,Automatic,SUV,5,19.7,1462,3,Daily Commute
+15,Maruti Suzuki,Baleno,2024,9.0,Petrol,Manual,Hatchback,5,22.7,1197,3,Daily Commute
+16,Maruti Suzuki,Jimny,2023,13.5,Petrol,Manual,SUV,5,16.6,1462,3,Off-road
+17,Mahindra,Scorpio N,2025,14.9,Diesel,Automatic,SUV,7,16.4,1997,4,Off-road
+18,Tata,Altroz,2022,10.3,Petrol,Manual,Hatchback,5,21.7,1199,4,Daily Commute
+19,Mahindra,Scorpio Classic,2024,14.6,Diesel,Automatic,SUV,7,12.3,2179,4,Off-road
+20,MG,ZS EV,2022,24.7,Electric,Automatic,SUV,5,461,0,3,Daily Commute
+21,Porsche,Taycan,2022,147.0,Electric,Automatic,Sedan,5,490,0,5,Sports
+22,Hyundai,Grand i10 Nios,2022,7.1,Petrol,Automatic,Hatchback,5,18.2,1197,2,Daily Commute
+23,Mercedes-Benz,A-Class Limousine,2024,48.1,Petrol,Automatic,Sedan,5,17.3,1332,5,Luxury
+24,Honda,City Hybrid,2022,19.9,Petrol,Automatic,Sedan,5,26.9,1498,5,Family
+25,Kia,EV9,2022,75.9,Electric,Automatic,SUV,7,501,0,4,Luxury
+26,Hyundai,Venue N Line,2025,14.2,Petrol,Manual,SUV,5,18.4,1482,4,Sports
+27,Maruti Suzuki,Alto K10,2025,5.2,Petrol,Automatic,Hatchback,5,20.2,796,2,Daily Commute
+28,BMW,X3,2024,59.4,Diesel,Automatic,SUV,5,14.2,1998,4,Luxury
+29,Tesla,Model S,2025,103.2,Electric,Automatic,Sedan,5,652,0,5,Luxury
+30,Toyota,Fortuner Legender,2023,41.5,Diesel,Automatic,SUV,7,10.1,2755,4,Luxury
+31,Tata,Safari,2025,26.8,Diesel,Manual,SUV,7,13.7,1956,5,Family
+32,Audi,A4,2022,52.0,Diesel,Automatic,Sedan,5,13.7,1984,5,Luxury
+33,Land Rover,Defender,2022,106.7,Diesel,Automatic,SUV,7,9.3,1997,5,Off-road
+34,Mahindra,Scorpio N,2022,20.8,Diesel,Automatic,SUV,7,15.2,1997,4,Off-road
+35,Toyota,Rumion,2023,11.5,Diesel,Manual,MUV,7,19.2,1462,4,Family
+36,Tata,Tigor EV,2025,13.5,Electric,Automatic,Sedan,5,315,0,3,Daily Commute
+37,BMW,X3,2024,67.8,Diesel,Automatic,SUV,5,13.1,1998,4,Luxury
+38,Maruti Suzuki,Jimny,2024,14.6,Diesel,Manual,SUV,5,15.7,1462,4,Off-road
+39,Mercedes-Benz,CLE Coupe,2023,78.8,Diesel,Automatic,Coupe,4,13.6,1991,4,Sports
+40,Maruti Suzuki,Ciaz,2025,9.2,Diesel,Manual,Sedan,5,21.7,1462,4,Family
+41,Porsche,Macan,2024,105.5,Diesel,Automatic,SUV,5,10.1,1984,5,Sports
+42,Porsche,Taycan,2023,178.3,Electric,Automatic,Sedan,5,490,0,5,Sports
+43,Volvo,S90,2022,62.4,Diesel,Automatic,Sedan,5,14.0,1969,4,Luxury
+44,BMW,i7,2022,195.6,Electric,Automatic,Sedan,5,625,0,5,Luxury
+45,BMW,7 Series,2024,140.5,Petrol,Automatic,Sedan,5,9.9,2998,5,Luxury
+46,Mercedes-Benz,GLB,2024,48.4,Petrol,Automatic,SUV,7,15.8,1332,5,Luxury
+47,Maruti Suzuki,Alto K10,2023,3.6,Petrol,Manual,Hatchback,5,20.9,796,2,Daily Commute
+48,Audi,Q7,2025,87.2,Petrol,Automatic,SUV,7,10.3,2967,5,Luxury
+49,Volkswagen,Taigun,2023,16.5,Petrol,Automatic,SUV,5,17.2,1498,4,Daily Commute
+50,Lexus,LS,2024,183.5,Petrol,Automatic,Sedan,5,10.5,3456,5,Luxury
+51,Tata,Safari,2022,21.2,Diesel,Manual,SUV,7,13.5,1956,5,Family
+52,MG,Astor,2024,13.8,Diesel,Automatic,SUV,5,13.6,1498,4,Daily Commute
+53,Maruti Suzuki,Jimny,2025,13.3,Petrol,Manual,SUV,5,15.6,1462,3,Off-road
+54,Tesla,Model 3,2025,54.7,Electric,Automatic,Sedan,5,550,0,4,Luxury
+55,Porsche,718 Cayman,2022,119.3,Petrol,Automatic,Coupe,2,9.7,1988,5,Sports
+56,Jeep,Compass,2022,26.5,Diesel,Automatic,SUV,5,13.8,1956,5,Off-road
+57,Volvo,XC40 Recharge,2025,57.7,Electric,Automatic,SUV,5,418,0,5,Luxury
+58,Kia,Carens,2024,19.1,Diesel,Manual,SUV,7,17.6,1497,5,Family
+59,Maruti Suzuki,Vitara Brezza,2022,10.4,Petrol,Manual,SUV,5,18.0,1462,3,Daily Commute
+60,Toyota,Rumion,2023,10.7,Petrol,Automatic,MUV,7,20.8,1462,4,Family
+61,Tata,Punch EV,2024,14.1,Electric,Automatic,SUV,5,421,0,4,Daily Commute
+62,Hyundai,Creta,2022,16.1,Diesel,Automatic,SUV,5,18.5,1497,3,Family
+63,Maruti Suzuki,Celerio,2023,6.2,Petrol,Manual,Hatchback,5,26.3,998,3,Daily Commute
+64,Volkswagen,Tiguan,2022,35.5,Diesel,Automatic,SUV,5,11.0,1984,4,Luxury
+65,Jeep,Wrangler,2023,56.8,Diesel,Automatic,SUV,5,9.9,1995,4,Off-road
+66,Citroën,C3 Aircross,2023,12.4,Petrol,Automatic,SUV,5,18.4,1199,4,Family
+67,Maruti Suzuki,Grand Vitara,2024,15.6,Diesel,Manual,SUV,5,20.3,1462,4,Family
+68,BMW,3 Series Gran Limousine,2024,53.8,Petrol,Automatic,Sedan,5,16.9,1998,5,Luxury
+69,Jaguar,F-Pace,2024,74.5,Diesel,Automatic,SUV,5,12.7,1997,4,Luxury
+70,Citroën,eC3,2022,12.5,Electric,Automatic,SUV,5,320,0,3,Daily Commute
+71,Porsche,Cayenne Coupe,2022,199.4,Diesel,Automatic,SUV,5,9.2,2894,5,Sports
+72,Jaguar,I-Pace,2025,111.6,Electric,Automatic,SUV,5,470,0,5,Luxury
+73,Honda,City Hybrid,2022,19.9,Petrol,Automatic,Sedan,5,29.5,1498,5,Family
+74,Jaguar,F-Type,2023,103.6,Petrol,Automatic,Coupe,2,11.6,1997,5,Sports
+75,Tata,Punch,2022,9.5,Petrol,Manual,SUV,5,17.6,1199,4,Daily Commute
+76,BMW,X7,2024,122.1,Petrol,Automatic,SUV,7,9.1,2998,5,Luxury
+77,Tesla,Model S,2023,101.8,Electric,Automatic,Sedan,5,652,0,5,Luxury
+78,Kia,Seltos,2023,19.9,Petrol,Manual,SUV,5,17.9,1497,5,Family
+79,Maruti Suzuki,Swift,2025,7.0,Petrol,Manual,Hatchback,5,23.4,1197,2,Daily Commute
+80,Jeep,Wrangler,2023,59.3,Petrol,Automatic,SUV,5,10.6,1995,4,Off-road
+81,Audi,e-tron GT,2022,107.2,Electric,Automatic,Sedan,5,590,0,5,Luxury
+82,BMW,5 Series,2024,73.0,Diesel,Automatic,Sedan,5,14.2,2998,5,Luxury
+83,Volvo,XC60,2023,70.9,Diesel,Automatic,SUV,5,13.8,1969,4,Luxury
+84,Audi,Q5,2023,67.7,Petrol,Automatic,SUV,5,12.3,1984,5,Luxury
+85,MG,Hector,2023,17.6,Petrol,Automatic,SUV,5,14.8,1451,4,Family
+86,Audi,e-tron GT,2025,106.2,Electric,Automatic,Sedan,5,590,0,5,Luxury
+87,Lexus,RX,2022,99.6,Diesel,Automatic,SUV,5,17.2,2487,5,Luxury
+88,Toyota,Urban Cruiser Hyryder,2025,15.1,Diesel,Manual,SUV,5,21.5,1462,4,Family
+89,Jeep,Grand Cherokee,2024,82.7,Petrol,Automatic,SUV,5,11.1,1995,5,Off-road
+90,Volvo,XC60,2023,67.9,Diesel,Automatic,SUV,5,13.0,1969,5,Luxury
+91,Hyundai,Tucson,2023,30.1,Petrol,Automatic,SUV,5,19.6,1999,4,Luxury
+92,Skoda,Superb,2024,36.6,Diesel,Automatic,Sedan,5,13.6,1984,3,Luxury
+93,Land Rover,Range Rover Sport,2023,151.4,Diesel,Automatic,SUV,5,9.5,2996,5,Luxury
+94,Renault,Triber,2023,7.4,Petrol,Manual,SUV,7,19.6,999,2,Family
+95,BMW,Z4,2025,78.4,Diesel,Automatic,Coupe,2,13.6,1998,4,Sports
+96,Jaguar,I-Pace,2022,113.2,Electric,Automatic,SUV,5,470,0,5,Luxury
+97,Maruti Suzuki,Ertiga,2024,11.3,Petrol,Manual,MUV,7,21.6,1462,3,Family
+98,Honda,City Hybrid,2024,20.4,Diesel,Manual,Sedan,5,25.7,1498,3,Family
+99,Mercedes-Benz,EQS,2024,128.6,Electric,Automatic,Sedan,5,857,0,5,Luxury
+100,BMW,i4,2024,73.1,Electric,Automatic,Sedan,5,590,0,4,Luxury
+101,Audi,A6,2025,71.1,Diesel,Automatic,Sedan,5,14.2,1984,5,Luxury
+102,BMW,7 Series,2023,160.5,Diesel,Automatic,Sedan,5,9.2,2998,5,Luxury
+103,Skoda,Slavia,2023,15.6,Diesel,Automatic,Sedan,5,19.5,1498,3,Daily Commute
+104,Mercedes-Benz,AMG GT,2024,226.0,Petrol,Automatic,Coupe,2,8.4,3982,5,Sports
+105,BMW,M4,2022,152.7,Petrol,Automatic,Coupe,4,8.3,2993,5,Sports
+106,Hyundai,i20,2024,9.7,Petrol,Manual,Hatchback,5,19.7,1197,4,Daily Commute
+107,Mercedes-Benz,GLE,2023,98.7,Diesel,Automatic,SUV,5,11.9,1991,5,Luxury
+108,Tata,Nexon EV,2024,19.8,Electric,Automatic,SUV,5,465,0,3,Family
+109,BMW,3 Series,2024,61.4,Petrol,Automatic,Sedan,5,16.3,1998,4,Luxury
+110,Hyundai,Aura,2025,9.5,Petrol,Manual,Sedan,5,20.6,1197,3,Daily Commute
+111,Honda,City,2023,12.6,Petrol,Manual,Sedan,5,18.9,1498,3,Family
+112,Mercedes-Benz,S-Class,2025,173.3,Diesel,Automatic,Sedan,5,10.9,2999,5,Luxury
+113,Mahindra,Bolero Neo,2024,11.8,Diesel,Manual,SUV,7,14.0,1493,4,Off-road
+114,Honda,City,2022,15.7,Diesel,Automatic,Sedan,5,17.9,1498,4,Family
+115,Audi,RS e-tron GT,2023,247.5,Electric,Automatic,Sedan,4,646,0,5,Sports
+116,Kia,Sonet,2022,7.9,Petrol,Manual,Hatchback,5,16.6,1197,3,Daily Commute
+117,Audi,e-tron GT,2022,109.6,Electric,Automatic,Sedan,5,590,0,5,Luxury
+118,BMW,X1,2023,46.7,Petrol,Automatic,SUV,5,16.2,1998,5,Luxury
+119,Hyundai,Tucson,2024,28.8,Petrol,Manual,SUV,5,18.2,1999,4,Luxury
+120,Mahindra,XUV300,2024,12.2,Diesel,Manual,SUV,5,17.5,1497,4,Daily Commute
+121,Nissan,Magnite,2022,10.1,Petrol,Automatic,SUV,5,20.8,999,4,Daily Commute
+122,Tata,Curvv EV,2024,19.4,Electric,Manual,SUV,5,585,0,4,Daily Commute
+123,BMW,4 Series Gran Coupe,2025,76.3,Petrol,Automatic,Coupe,5,14.7,1998,5,Sports
+124,Mercedes-Benz,Maybach S-Class,2024,261.6,Petrol,Automatic,Sedan,5,8.1,3982,5,Luxury
+125,Maruti Suzuki,Fronx,2025,10.7,Petrol,Manual,SUV,5,20.4,1197,3,Daily Commute
+126,Land Rover,Range Rover Velar,2023,89.0,Petrol,Automatic,SUV,5,12.2,1997,5,Luxury
+127,Hyundai,Creta,2023,12.9,Diesel,Manual,SUV,5,16.2,1497,4,Family
+128,Toyota,Camry,2025,49.9,Diesel,Automatic,Sedan,5,19.8,2487,4,Luxury
+129,Jeep,Compass,2024,20.5,Diesel,Automatic,SUV,5,13.5,1956,3,Off-road
+130,BMW,XM,2023,163.8,Petrol,Automatic,SUV,5,12.2,2993,5,Luxury
+131,Tata,Tigor,2025,8.7,Petrol,Automatic,Sedan,5,21.1,1199,3,Daily Commute
+132,BMW,M2,2023,98.3,Petrol,Automatic,Coupe,4,8.6,2993,5,Sports
+133,Maruti Suzuki,Vitara Brezza,2025,13.2,Petrol,Manual,SUV,5,19.1,1462,3,Daily Commute
+134,Jeep,Wrangler,2025,59.9,Petrol,Automatic,SUV,5,9.5,1995,4,Off-road
+135,Mercedes-Benz,E-Class,2024,85.7,Diesel,Automatic,Sedan,5,13.6,1991,5,Luxury
+136,Land Rover,Defender,2024,106.7,Diesel,Automatic,SUV,7,10.3,1997,5,Off-road
+137,Tata,Tiago EV,2024,11.8,Electric,Manual,Hatchback,5,315,0,3,Daily Commute
+138,Toyota,Innova Hycross,2024,25.6,Diesel,Manual,MUV,7,22.8,1987,4,Family
+139,BMW,M4,2022,152.9,Petrol,Automatic,Coupe,4,8.4,2993,5,Sports
+140,Toyota,Innova Hycross,2024,21.6,Diesel,Automatic,MUV,7,24.0,1987,3,Family
+141,Mini,Cooper S,2024,47.2,Petrol,Automatic,Hatchback,4,13.9,1998,4,Sports
+142,Kia,Seltos,2024,16.2,Petrol,Automatic,SUV,5,15.8,1497,3,Family
+143,Land Rover,Range Rover Evoque,2022,71.2,Electric,Automatic,SUV,5,13,1997,4,Luxury
+144,Hyundai,Ioniq 5,2024,45.6,Electric,Automatic,SUV,5,631,0,4,Luxury
+145,BMW,3 Series Gran Limousine,2024,59.3,Petrol,Automatic,Sedan,5,17.3,1998,5,Luxury
+146,Maruti Suzuki,Baleno,2025,9.5,Petrol,Manual,Hatchback,5,21.5,1197,4,Daily Commute
+147,BYD,Seal,2025,52.7,Electric,Automatic,Sedan,5,650,0,5,Luxury
+148,Mini,Cooper SE,2022,48.9,Electric,Automatic,Hatchback,4,270,0,4,Daily Commute
+149,Porsche,911,2024,257.3,Diesel,Automatic,Coupe,2,8.8,2981,5,Sports
+150,Volkswagen,Taigun,2023,15.0,Diesel,Manual,SUV,5,16.3,1498,3,Daily Commute
+151,Hyundai,Alcazar,2022,17.4,Diesel,Manual,SUV,7,19.7,1493,5,Family
+152,MG,Gloster,2022,39.6,Diesel,Automatic,SUV,7,11.9,1996,4,Luxury
+153,BMW,3 Series,2023,57.2,Diesel,Automatic,Sedan,5,16.6,1998,4,Luxury
+154,BYD,Atto 3,2025,34.0,Electric,Automatic,SUV,5,521,0,4,Daily Commute
+155,Tata,Nexon,2023,14.1,Petrol,Manual,SUV,5,15.4,1199,4,Family
+156,Renault,Triber,2025,7.4,Petrol,Automatic,SUV,7,19.4,999,2,Family
+157,Tesla,Model S,2023,102.2,Electric,Automatic,Sedan,5,652,0,5,Luxury
+158,Lexus,LS,2022,186.1,Diesel,Automatic,Sedan,5,9.5,3456,5,Luxury
+159,BMW,5 Series,2024,75.4,Diesel,Automatic,Sedan,5,14.2,2998,4,Luxury
+160,Land Rover,Range Rover Sport,2024,145.7,Petrol,Automatic,SUV,5,10.9,2996,5,Luxury
+161,Maruti Suzuki,Baleno,2024,7.8,Petrol,Automatic,Hatchback,5,21.1,1197,2,Daily Commute
+162,Mahindra,Thar,2022,12.9,Diesel,Automatic,SUV,4,14.5,1497,3,Off-road
+163,Nissan,Magnite,2024,9.4,Petrol,Manual,SUV,5,19.5,999,3,Daily Commute
+164,Toyota,Innova Hycross,2023,21.8,Petrol,Automatic,MUV,7,21.2,1987,3,Family
+165,Maruti Suzuki,XL6,2025,14.1,Diesel,Manual,MUV,7,18.4,1462,4,Family
+166,Mahindra,Marazzo,2022,16.7,Petrol,Automatic,MUV,8,17.3,1497,3,Family
+167,Toyota,Glanza,2025,8.8,Petrol,Manual,Hatchback,5,21.3,1197,4,Daily Commute
+168,Maruti Suzuki,WagonR,2025,5.8,Petrol,Manual,Hatchback,5,22.1,1197,2,Family
+169,BMW,8 Series Gran Coupe,2024,169.5,Petrol,Automatic,Coupe,4,9.4,2993,5,Luxury
+170,BMW,X1,2024,49.9,Diesel,Automatic,SUV,5,15.3,1998,4,Luxury
+171,Renault,Kwid,2025,6.5,Petrol,Automatic,Hatchback,5,24.1,999,2,Daily Commute
+172,Isuzu,MU-X,2024,36.8,Petrol,Automatic,SUV,7,11.2,1898,5,Off-road
+173,BYD,Seal,2025,51.7,Electric,Automatic,Sedan,5,650,0,5,Luxury
+174,Mercedes-Benz,S-Class,2022,161.3,Petrol,Automatic,Sedan,5,9.2,2999,5,Luxury
+175,Audi,A8 L,2025,121.1,Diesel,Automatic,Sedan,5,9.3,2995,5,Luxury
+176,Mercedes-Benz,GLA,2025,49.9,Petrol,Automatic,SUV,5,15.1,1332,4,Luxury
+177,Nissan,X-Trail,2022,50.0,Petrol,Automatic,SUV,5,17.3,1497,5,Luxury
+178,Mahindra,Scorpio N,2025,22.2,Diesel,Automatic,SUV,7,15.7,1997,4,Off-road
+179,Porsche,Cayenne,2025,142.9,Petrol,Automatic,SUV,5,8.9,2894,5,Luxury
+180,Mercedes-Benz,GLC,2022,69.0,Diesel,Automatic,SUV,5,12.8,1991,4,Luxury
+181,Hyundai,Creta,2022,15.3,Petrol,Automatic,SUV,5,16.9,1497,3,Family
+182,Porsche,Panamera,2022,191.6,Diesel,Automatic,Sedan,5,8.2,2894,5,Luxury
+183,Mercedes-Benz,GLS,2025,136.6,Diesel,Automatic,SUV,7,10.0,2925,5,Luxury
+184,Mahindra,Bolero Neo,2025,11.0,Diesel,Automatic,SUV,7,14.5,1493,3,Off-road
+185,Force Motors,Gurkha,2022,17.8,Diesel,Automatic,SUV,7,10.3,2596,5,Off-road
+186,Volkswagen,Virtus,2022,18.8,Diesel,Manual,Sedan,5,19.2,1498,5,Daily Commute
+187,Citroën,C5 Aircross,2023,36.7,Diesel,Automatic,SUV,5,15.1,1997,3,Luxury
+188,Hyundai,Venue,2023,7.9,Petrol,Manual,SUV,5,18.6,1197,3,Daily Commute
+189,Kia,EV6,2024,63.1,Electric,Automatic,SUV,5,528,0,4,Luxury
+190,Volkswagen,Virtus,2024,18.0,Diesel,Automatic,Sedan,5,16.4,1498,5,Daily Commute
+191,MG,Hector Plus,2024,21.4,Diesel,Automatic,SUV,7,12.9,1451,5,Family
+192,Mahindra,Marazzo,2024,15.7,Petrol,Automatic,MUV,8,15.9,1497,4,Family
+193,BMW,iX,2023,115.6,Electric,Automatic,SUV,5,630,0,5,Luxury
+194,Hyundai,Aura,2025,7.4,Petrol,Automatic,Sedan,5,20.1,1197,2,Daily Commute
+195,Maruti Suzuki,Ignis,2022,6.4,Petrol,Automatic,Hatchback,5,19.1,1197,2,Daily Commute
+196,Mini,Cooper SE,2024,49.0,Electric,Automatic,Hatchback,4,270,0,4,Daily Commute
+197,Maruti Suzuki,Dzire,2023,7.4,Petrol,Automatic,Sedan,5,22.4,1197,3,Family
+198,MG,Comet EV,2023,8.0,Electric,Manual,SUV,4,230,0,3,Daily Commute
+199,Audi,Q8,2022,114.3,Diesel,Automatic,SUV,5,9.3,2995,5,Luxury
+200,Volkswagen,Virtus,2024,15.6,Diesel,Automatic,Sedan,5,17.3,1498,3,Daily Commute
+201,Isuzu,V-Cross,2024,23.4,Petrol,Automatic,SUV,5,12.9,1898,5,Off-road
+202,Tata,Altroz,2023,8.4,Petrol,Manual,Hatchback,5,20.3,1199,3,Daily Commute
+203,Hyundai,Verna,2022,12.5,Petrol,Manual,Sedan,5,18.9,1482,3,Family
+204,Mercedes-Benz,A-Class Limousine,2023,46.6,Petrol,Automatic,Sedan,5,15.8,1332,5,Luxury
+205,Audi,Q8 e-tron,2024,108.0,Electric,Automatic,SUV,5,600,0,5,Luxury
+206,Renault,Kwid,2025,5.0,Petrol,Manual,Hatchback,5,20.8,999,2,Daily Commute
+207,Mahindra,Marazzo,2025,14.6,Diesel,Automatic,MUV,8,16.4,1497,4,Family
+208,Mercedes-Benz,EQS,2024,128.0,Electric,Automatic,Sedan,5,857,0,5,Luxury
+209,Toyota,Glanza,2025,6.8,Petrol,Automatic,Hatchback,5,21.3,1197,3,Daily Commute
+210,Toyota,Fortuner,2024,49.2,Petrol,Automatic,SUV,7,10.0,2755,5,Off-road
+211,Volvo,S90,2023,65.3,Petrol,Automatic,Sedan,5,13.8,1969,5,Luxury
+212,Hyundai,i20 N Line,2022,13.2,Diesel,Manual,Hatchback,5,18.2,1482,3,Sports
+213,Mini,Cooper SE,2023,49.6,Electric,Automatic,Hatchback,4,270,0,4,Daily Commute
+214,Citroën,C5 Aircross,2024,36.4,Diesel,Automatic,SUV,5,15.4,1997,5,Luxury
+215,Jeep,Grand Cherokee,2024,84.3,Diesel,Automatic,SUV,5,12.1,1995,5,Off-road
+216,Citroën,eC3,2024,11.9,Electric,Automatic,SUV,5,320,0,4,Daily Commute
+217,Mercedes-Benz,GLE,2022,100.0,Diesel,Automatic,SUV,5,12.7,1991,5,Luxury
+218,Mahindra,XUV400 EV,2022,16.7,Electric,Automatic,SUV,5,456,0,4,Daily Commute
+219,Skoda,Kushaq,2025,14.0,Diesel,Manual,SUV,5,17.8,1498,4,Daily Commute
+220,Audi,RS Q8,2022,238.3,Petrol,Automatic,SUV,5,8.2,3996,5,Sports
+221,Kia,EV6,2022,63.0,Electric,Automatic,SUV,5,528,0,4,Luxury
+222,MG,Comet EV,2024,8.2,Electric,Automatic,SUV,4,230,0,4,Daily Commute
+223,Toyota,Urban Cruiser Taisor,2023,10.1,Petrol,Automatic,SUV,5,21.2,1197,3,Daily Commute
+224,Maruti Suzuki,Grand Vitara,2023,12.0,Petrol,Automatic,SUV,5,23.0,1462,3,Family
+225,Land Rover,Defender,2025,141.9,Petrol,Automatic,SUV,7,10.3,1997,5,Off-road
+226,Skoda,Kodiaq,2024,41.3,Diesel,Automatic,SUV,7,11.9,1984,4,Luxury
+227,Honda,Elevate,2025,12.7,Electric,Automatic,SUV,5,15,1498,3,Family
+228,Tesla,Model Y,2025,59.8,Electric,Automatic,SUV,5,533,0,5,Family
+229,Renault,Kwid,2025,5.1,Petrol,Manual,Hatchback,5,22.9,999,3,Daily Commute
+230,Renault,Kiger,2025,11.3,Petrol,Automatic,SUV,5,21.5,999,3,Daily Commute
+231,Maruti Suzuki,Ciaz,2024,9.5,Petrol,Manual,Sedan,5,22.0,1462,4,Family
+232,Toyota,Land Cruiser,2025,212.0,Petrol,Automatic,SUV,7,7.3,3346,5,Luxury
+233,Porsche,Macan,2023,83.1,Petrol,Automatic,SUV,5,9.9,1984,5,Sports
+234,Jaguar,XF,2022,74.0,Diesel,Automatic,Sedan,5,14.2,1997,5,Luxury
+235,Toyota,Innova Crysta,2023,19.1,Diesel,Automatic,MUV,8,10.8,2393,4,Family
+236,Mercedes-Benz,A-Class Limousine,2025,50.0,Petrol,Automatic,Sedan,5,17.1,1332,5,Luxury
+237,Honda,Amaze,2024,10.1,Petrol,Manual,Hatchback,5,16.6,1199,3,Daily Commute
+238,BMW,M4,2023,150.7,Diesel,Automatic,Coupe,4,9.5,2993,5,Sports
+239,Tata,Curvv EV,2024,21.3,Electric,Automatic,SUV,5,585,0,3,Daily Commute
+240,Land Rover,Range Rover Velar,2022,83.3,Petrol,Automatic,SUV,5,12.5,1997,5,Luxury
+241,Hyundai,Aura,2022,9.5,Petrol,Manual,Sedan,5,19.6,1197,4,Daily Commute
+242,Volvo,XC60,2024,72.0,Diesel,Automatic,SUV,5,12.3,1969,4,Luxury
+243,Maruti Suzuki,XL6,2025,12.1,Diesel,Manual,MUV,7,20.2,1462,3,Family
+244,Mercedes-Benz,EQS SUV,2022,137.0,Electric,Automatic,SUV,7,857,0,5,Luxury
+245,Maruti Suzuki,S-Presso,2023,4.5,Petrol,Automatic,Hatchback,5,25.5,998,3,Daily Commute
+246,Skoda,Slavia,2023,16.8,Diesel,Automatic,Sedan,5,19.7,1498,4,Daily Commute
+247,Jeep,Meridian,2023,32.0,Diesel,Automatic,SUV,7,12.2,1956,3,Off-road
+248,MG,Hector,2023,14.9,Petrol,Manual,SUV,5,15.1,1451,3,Family
+249,BMW,i4,2025,73.2,Electric,Automatic,Sedan,5,590,0,5,Luxury
+250,Porsche,718 Cayman,2024,135.9,Diesel,Automatic,Coupe,2,9.3,1988,5,Sports
+251,Mercedes-Benz,EQB,2025,71.1,Electric,Automatic,SUV,7,423,0,5,Luxury
+252,Mini,Cooper,2025,43.2,Diesel,Automatic,Hatchback,4,16.1,1499,4,Sports
+253,Mini,Countryman,2024,51.3,Petrol,Automatic,SUV,5,13.6,1499,4,Daily Commute
+254,Tesla,Model X,2024,149.0,Electric,Automatic,SUV,7,560,0,5,Luxury
+255,Tesla,Model Y,2023,45.5,Electric,Automatic,SUV,5,533,0,5,Family
+256,Tesla,Model Y,2024,49.7,Electric,Automatic,SUV,5,533,0,5,Family
+257,Maruti Suzuki,Fronx,2025,9.9,Petrol,Automatic,SUV,5,21.7,1197,3,Daily Commute
+258,BMW,X5,2025,88.9,Petrol,Automatic,SUV,5,12.0,2998,5,Luxury
+259,Toyota,Rumion,2025,10.9,Petrol,Automatic,MUV,7,19.9,1462,4,Family
+260,Lexus,ES,2024,62.2,Petrol,Automatic,Sedan,5,22.2,2487,4,Luxury
+261,Audi,RS Q8,2024,233.1,Diesel,Automatic,SUV,5,7.3,3996,5,Sports
+262,Volvo,XC40,2023,48.8,Diesel,Automatic,SUV,5,13.9,1969,5,Luxury
+263,Mercedes-Benz,Maybach S-Class,2025,298.8,Diesel,Automatic,Sedan,5,7.8,3982,5,Luxury
+264,Hyundai,Tucson,2024,32.2,Diesel,Automatic,SUV,5,16.9,1999,5,Luxury
+265,Maruti Suzuki,Dzire,2022,9.4,Petrol,Manual,Sedan,5,21.8,1197,4,Family
+266,Land Rover,Range Rover,2023,302.8,Diesel,Automatic,SUV,5,8.6,2996,5,Luxury
+267,Citroën,eC3,2024,12.2,Electric,Automatic,SUV,5,320,0,3,Daily Commute
+268,Porsche,Panamera,2022,171.8,Diesel,Automatic,Sedan,5,8.4,2894,5,Luxury
+269,Jaguar,F-Pace,2023,70.5,Diesel,Automatic,SUV,5,14.3,1997,5,Luxury
+270,Lexus,NX,2023,69.5,Diesel,Automatic,SUV,5,22.1,2487,4,Luxury
+271,Volvo,S60,2024,49.9,Diesel,Automatic,Sedan,5,13.9,1969,5,Luxury
+272,Tesla,Model 3,2023,52.2,Electric,Automatic,Sedan,5,550,0,5,Luxury
+273,Toyota,Urban Cruiser Taisor,2025,13.3,Petrol,Automatic,SUV,5,22.5,1197,4,Daily Commute
+274,Jeep,Meridian,2023,30.8,Diesel,Automatic,SUV,7,13.5,1956,5,Off-road
+275,BMW,5 Series,2023,75.2,Diesel,Automatic,Sedan,5,14.2,2998,4,Luxury
+276,Mahindra,Bolero Neo,2024,11.8,Diesel,Automatic,SUV,7,12.6,1493,4,Off-road
+277,MG,Comet EV,2024,9.9,Electric,Automatic,SUV,4,230,0,4,Daily Commute
+278,Mercedes-Benz,GLS,2022,136.2,Petrol,Automatic,SUV,7,10.5,2925,5,Luxury
+279,Mercedes-Benz,C-Class,2023,64.0,Petrol,Automatic,Sedan,5,14.8,1496,5,Luxury
+280,Nissan,Magnite,2025,10.7,Petrol,Automatic,SUV,5,20.7,999,3,Daily Commute
+281,Maruti Suzuki,Invicto,2023,25.3,Petrol,Manual,SUV,7,23.2,1987,3,Family
+282,Tata,Tiago,2023,7.8,Petrol,Automatic,Hatchback,5,21.9,1199,3,Daily Commute
+283,Mahindra,XUV700,2025,22.2,Petrol,Manual,SUV,7,16.6,1997,4,Family
+284,MG,ZS EV,2025,22.7,Electric,Manual,SUV,5,461,0,5,Daily Commute
+285,Audi,Q8,2024,112.8,Diesel,Automatic,SUV,5,10.4,2995,5,Luxury
+286,Skoda,Slavia,2024,16.4,Petrol,Automatic,Sedan,5,19.6,1498,5,Daily Commute
+287,Tata,Harrier,2022,20.2,Diesel,Automatic,SUV,5,14.3,1956,4,Family
+288,Jaguar,F-Pace,2022,75.4,Diesel,Automatic,SUV,5,14.3,1997,4,Luxury
+289,MG,Gloster,2023,42.4,Diesel,Automatic,SUV,7,10.9,1996,4,Luxury
+290,Jeep,Meridian,2025,30.2,Petrol,Automatic,SUV,7,13.0,1956,5,Off-road
+291,Tata,Tigor,2023,9.7,Petrol,Manual,Sedan,5,21.5,1199,4,Daily Commute
+292,BYD,e6,2022,29.8,Electric,Automatic,Sedan,5,415,0,5,Daily Commute
+293,Volvo,XC90,2025,93.3,Petrol,Automatic,SUV,7,12.6,1969,5,Luxury
+294,BMW,8 Series Gran Coupe,2023,165.1,Petrol,Automatic,Coupe,4,8.9,2993,5,Luxury
+295,Tata,Curvv,2023,11.1,Diesel,Automatic,SUV,5,18.6,1497,4,Daily Commute
+296,Mercedes-Benz,EQS,2023,125.5,Electric,Automatic,Sedan,5,857,0,5,Luxury
+297,BMW,X1,2023,48.7,Diesel,Automatic,SUV,5,15.3,1998,5,Luxury
+298,BMW,3 Series,2025,61.5,Petrol,Automatic,Sedan,5,15.4,1998,4,Luxury
+299,BMW,2 Series Gran Coupe,2022,41.3,Diesel,Automatic,Sedan,5,14.3,1998,5,Luxury
+300,Mahindra,XUV700,2023,17.2,Petrol,Automatic,SUV,7,16.9,1997,3,Family
+301,BMW,i7,2024,199.7,Electric,Automatic,Sedan,5,625,0,5,Luxury
+302,Toyota,Innova Crysta,2024,24.0,Diesel,Automatic,MUV,8,11.1,2393,4,Family
+303,Jaguar,XF,2025,75.6,Petrol,Automatic,Sedan,5,13.5,1997,4,Luxury
+304,Isuzu,MU-X,2024,35.1,Petrol,Automatic,SUV,7,11.0,1898,5,Off-road
+305,Mercedes-Benz,GLS,2024,132.3,Petrol,Automatic,SUV,7,10.3,2925,5,Luxury
+306,Audi,RS e-tron GT,2024,244.0,Electric,Automatic,Sedan,4,646,0,5,Sports
+307,Mahindra,Bolero,2025,10.4,Petrol,Manual,SUV,7,13.9,1493,3,Off-road
+308,Hyundai,Grand i10 Nios,2022,6.9,Petrol,Manual,Hatchback,5,21.2,1197,2,Daily Commute
+309,Hyundai,Venue,2022,10.5,Petrol,Manual,SUV,5,16.4,1197,3,Daily Commute
+310,Audi,Q8 e-tron,2024,108.2,Electric,Automatic,SUV,5,600,0,5,Luxury
+311,Citroën,C3,2023,7.1,Petrol,Manual,Hatchback,5,19.1,1199,2,Daily Commute
+312,Mercedes-Benz,GLB,2022,50.3,Petrol,Automatic,SUV,7,15.6,1332,4,Luxury
+313,MG,ZS EV,2025,23.9,Electric,Manual,SUV,5,461,0,4,Daily Commute
+314,Land Rover,Discovery Sport,2023,68.1,Diesel,Automatic,SUV,7,11.2,1997,5,Luxury
+315,Citroën,C5 Aircross,2025,36.1,Diesel,Automatic,SUV,5,14.4,1997,4,Luxury
